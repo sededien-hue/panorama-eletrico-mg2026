@@ -1,0 +1,13 @@
+PANORAMA DO SETOR ELETRICO DE MINAS GERAIS
+
+Extraia o ZIP inteiro e abra site/ABRIR_DASHBOARD.html.
+Para hospedar, publique apenas site, usando index.html.
+
+O conteudo e os limites estao em README.md.
+Instrucoes completas: manutencao/documentacao/GUIA_TI.md.
+Bases e fontes: manutencao/dados.
+Catalogo: manutencao/documentacao/CATALOGO_FONTES.json.
+Integridade: python manutencao/ferramentas/verificar_pacote.py
+
+GitHub aguardando confirmacao da conta e do repositorio da Diretoria.
+Nenhum envio ou publicacao realizado.

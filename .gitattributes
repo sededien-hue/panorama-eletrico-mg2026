@@ -1,0 +1,7 @@
+# Preservar os bytes originais e os hashes em qualquer plataforma.
+* -text
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.woff2 binary
