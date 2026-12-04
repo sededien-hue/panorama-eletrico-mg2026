@@ -3,8 +3,8 @@
   "kind": "separate-data-v1",
   "html": {
     "path": "index.html",
-    "sha256": "b848a159f6bb869d10bc40781ac4ca0d725ec74fc261a1d48a3ce85f08908064",
-    "bytes": 2496924
+    "sha256": "041971afe58d27e9739b5ececa9b5f21fb45233cde7ff15f09e2f18e69464313",
+    "bytes": 2506117
   },
   "snapshot": {
     "path": "snapshot.f1d2ea513e8446d1a4d6f549d293c370db3ebeae6379061cdeeb3299ec9155ec.json",
